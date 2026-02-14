@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>АзбукаРемонта — Сервисный центр по ремонту мобильной техники</title>
+  <meta name="description" content="Профессиональный ремонт телефонов, планшетов и ноутбуков. Быстро, качественно, с гарантией.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__content">
+      <div class="preloader__logo">
+        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+          <rect class="preloader__rect" x="3" y="3" width="54" height="54" rx="12" stroke="var(--green)" stroke-width="2" pathLength="100"/>
+          <text x="30" y="40" text-anchor="middle" fill="var(--green)" font-size="30" font-weight="800" font-family="Unbounded" opacity="0" class="preloader__letter">А</text>
+        </svg>
+      </div>
+      <div class="preloader__bar">
+        <div class="preloader__bar-fill" id="preloaderBar"></div>
+      </div>
+      <span class="preloader__text">АзбукаРемонта</span>
+    </div>
+    <!-- Геометрические фигуры в прелоадере -->
+    <div class="preloader__geo preloader__geo-1">
+      <svg width="30" height="30" viewBox="0 0 30 30"><polygon points="15,2 28,26 2,26" fill="none" stroke="var(--green)" stroke-width="1" opacity="0.3"/></svg>
+    </div>
+    <div class="preloader__geo preloader__geo-2">
+      <svg width="24" height="24" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1" transform="rotate(45 12 12)" fill="none" stroke="var(--green)" stroke-width="1" opacity="0.2"/></svg>
+    </div>
+    <div class="preloader__geo preloader__geo-3">
+      <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="none" stroke="var(--green)" stroke-width="1" opacity="0.25"/></svg>
+    </div>
+    <div class="preloader__geo preloader__geo-4">
+      <svg width="20" height="20" viewBox="0 0 20 20"><polygon points="10,1 19,7 19,15 10,19 1,15 1,7" fill="none" stroke="var(--green)" stroke-width="1" opacity="0.2"/></svg>
+    </div>
+  </div>
+
+  <!-- Фоновый слой -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-layer__gradients"></div>
+    <div class="bg-layer__grid"></div>
+    <div class="bg-layer__glow"></div>
+  </div>
+
+  <!-- Геометрический фон -->
+  <div class="geo-bg" aria-hidden="true">
+    <div class="geo-shape geo-triangle geo-1"></div>
+    <div class="geo-shape geo-hexagon geo-2"></div>
+    <div class="geo-shape geo-diamond geo-3"></div>
+    <div class="geo-shape geo-circle geo-4"></div>
+    <div class="geo-shape geo-triangle geo-5"></div>
+    <div class="geo-shape geo-hexagon geo-6"></div>
+    <div class="geo-shape geo-diamond geo-7"></div>
+    <div class="geo-shape geo-circle geo-8"></div>
+    <div class="geo-shape geo-triangle geo-9"></div>
+    <div class="geo-shape geo-hexagon geo-10"></div>
+    <div class="geo-shape geo-circle geo-11"></div>
+    <div class="geo-shape geo-diamond geo-12"></div>
+    <div class="geo-shape geo-triangle geo-13"></div>
+    <div class="geo-shape geo-hexagon geo-14"></div>
+    <div class="geo-shape geo-circle geo-15"></div>
+  </div>
+
+  <!-- Топ-баннер "Бесплатная диагностика" -->
+  <div class="top-banner" id="topBanner">
+    <div class="top-banner__inner">
+      <span class="top-banner__icon">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1l1.8 5.4H15l-4.2 3.1 1.6 5.1L8 11.5l-4.4 3.1 1.6-5.1L1 6.4h5.2z" fill="currentColor"/></svg>
+      </span>
+      <span class="top-banner__text">Диагностика <strong>бесплатно</strong> — узнайте точную стоимость ремонта за 15 минут</span>
+      <a href="#contact" class="top-banner__cta">Записаться →</a>
+    </div>
+  </div>
+
+  <!-- Навигация -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+            <text x="16" y="22" text-anchor="middle" fill="currentColor" font-size="16" font-weight="700" font-family="Unbounded">А</text>
+          </svg>
+        </span>
+        <span class="nav__logo-text">Азбука<span class="accent">Ремонта</span></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#process" class="nav__link">Как работаем</a>
+        <a href="#pricing" class="nav__link">Цены</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contact" class="nav__link nav__link--cta">Связаться</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero секция -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <div class="hero__text">
+        <div class="hero__badge reveal" data-delay="0">
+          <span class="hero__badge-dot"></span>
+          Работаем ежедневно 9:00 — 21:00
+        </div>
+        <h1 class="hero__title reveal" data-delay="100">
+          Ремонт техники<br>
+          <span class="accent">нового поколения</span>
+        </h1>
+        <p class="hero__desc reveal" data-delay="200">
+          Профессиональный ремонт смартфонов, планшетов и ноутбуков с гарантией 3 месяца. 
+          Оригинальные запчасти, прозрачные цены, ремонт от 20 минут.
+        </p>
+        <div class="hero__actions reveal" data-delay="300">
+          <a href="#contact" class="btn btn--primary">
+            <span>Оставить заявку</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="tel:+74956650637" class="btn btn--ghost">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M6.62 7.79c.93 1.82 2.42 3.28 4.24 4.21l1.41-1.41a1 1 0 011.1-.23c1.17.45 2.43.7 3.73.7a1 1 0 011 1v3.64a1 1 0 01-1 1C7.61 16.7 1 10.09 1 2.1a1 1 0 011-1h3.64a1 1 0 011 1c0 1.3.25 2.56.7 3.73a1 1 0 01-.23 1.1L6.62 7.79z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+            <span>+7 (495) 665-06-37</span>
+          </a>
+        </div>
+        <div class="hero__stats reveal" data-delay="400">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="12500">0</span>
+            <span class="hero__stat-label">Устройств отремонтировано</span>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-row"><span class="hero__stat-num" data-count="99">0</span><span class="hero__stat-pct">%</span></div>
+            <span class="hero__stat-label">Довольных клиентов</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="10">0</span>
+            <span class="hero__stat-label">Лет на рынке</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual reveal" data-delay="200">
+        <div class="hero__device">
+          <div class="hero__device-glow"></div>
+          <div class="hero__device-phone">
+            <div class="hero__device-screen">
+              <div class="hero__device-notch">
+                <div class="hero__device-camera"></div>
+              </div>
+              <!-- Status bar -->
+              <div class="phone-statusbar">
+                <span class="phone-statusbar__time">14:26</span>
+                <div class="phone-statusbar__right">
+                  <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor" opacity="0.6"><rect x="0" y="6" width="2" height="4" rx="0.5"/><rect x="3" y="4" width="2" height="6" rx="0.5"/><rect x="6" y="2" width="2" height="8" rx="0.5"/><rect x="9" y="0" width="2" height="10" rx="0.5"/></svg>
+                  <svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"><rect x="0.5" y="0.5" width="13" height="9" rx="2"/><rect x="14" y="3" width="1.5" height="4" rx="0.5" fill="currentColor"/><rect x="2" y="2" width="8" height="6" rx="1" fill="var(--green)" stroke="none"/></svg>
+                </div>
+              </div>
+              <!-- App UI -->
+              <div class="phone-app">
+                <div class="phone-app__header">
+                  <div class="phone-app__logo">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="1" y="1" width="18" height="18" rx="4" stroke="var(--green)" stroke-width="1.5"/><text x="10" y="14.5" text-anchor="middle" fill="var(--green)" font-size="11" font-weight="700" font-family="Unbounded">А</text></svg>
+                  </div>
+                  <span class="phone-app__title">АзбукаРемонта</span>
+                </div>
+                <!-- Status card -->
+                <div class="phone-app__status-card" id="deviceStatus">
+                  <div class="phone-app__status-icon" id="statusIcon">
+                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="var(--green)" stroke-width="1.5"/><path d="M7 11.5l2.5 2.5L15 8.5" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div class="phone-app__status-text">
+                    <span class="phone-app__status-label" id="statusLabel">Бесплатная диагностика</span>
+                    <span class="phone-app__status-sub" id="statusSub">Определим точную проблему</span>
+                  </div>
+                </div>
+                <!-- Progress -->
+                <div class="phone-app__progress-wrap">
+                  <div class="phone-app__progress-header">
+                    <span>Прогресс ремонта</span>
+                    <span class="phone-app__progress-pct" id="progressPct">75%</span>
+                  </div>
+                  <div class="phone-app__progress">
+                    <div class="phone-app__progress-bar"></div>
+                  </div>
+                </div>
+                <!-- Service items -->
+                <div class="phone-app__services">
+                  <div class="phone-app__service-item">
+                    <div class="phone-app__service-dot phone-app__service-dot--done"></div>
+                    <span>Диагностика</span>
+                    <span class="phone-app__service-badge phone-app__service-badge--done">Готово</span>
+                  </div>
+                  <div class="phone-app__service-item">
+                    <div class="phone-app__service-dot phone-app__service-dot--active"></div>
+                    <span>Замена дисплея</span>
+                    <span class="phone-app__service-badge phone-app__service-badge--active">В работе</span>
+                  </div>
+                  <div class="phone-app__service-item">
+                    <div class="phone-app__service-dot"></div>
+                    <span>Тестирование</span>
+                    <span class="phone-app__service-badge">Ожидание</span>
+                  </div>
+                </div>
+                <!-- Bottom info -->
+                <div class="phone-app__bottom">
+                  <div class="phone-app__estimate">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="var(--green)" stroke-width="1"/><path d="M7 4v3l2 1.5" stroke="var(--green)" stroke-width="1" stroke-linecap="round"/></svg>
+                    <span>≈ 45 мин</span>
+                  </div>
+                  <div class="phone-app__price">2 990 ₽</div>
+                </div>
+              </div>
+              <!-- Home indicator -->
+              <div class="phone-home-indicator"></div>
+            </div>
+          </div>
+          <!-- Floating geometric accents around device -->
+          <div class="hero__float-shape hero__float-1">
+            <svg width="40" height="40" viewBox="0 0 40 40"><polygon points="20,2 38,38 2,38" fill="none" stroke="var(--green)" stroke-width="1.5" opacity="0.6"/></svg>
+          </div>
+          <div class="hero__float-shape hero__float-2">
+            <svg width="30" height="30" viewBox="0 0 30 30"><rect x="4" y="4" width="22" height="22" rx="2" transform="rotate(45 15 15)" fill="none" stroke="var(--green)" stroke-width="1.5" opacity="0.4"/></svg>
+          </div>
+          <div class="hero__float-shape hero__float-3">
+            <svg width="35" height="35" viewBox="0 0 35 35"><circle cx="17.5" cy="17.5" r="14" fill="none" stroke="var(--green)" stroke-width="1.5" opacity="0.5"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Наши услуги</span>
+        <h2 class="section-title">Ремонтируем <span class="accent">всё</span></h2>
+        <p class="section-desc">От замены стекла до сложного ремонта материнских плат — решаем любые задачи</p>
+      </div>
+      <div class="services__grid">
+        <!-- Телефоны -->
+        <div class="service-card tilt-card reveal" data-delay="0">
+          <div class="service-card__inner">
+            <div class="service-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect x="12" y="4" width="24" height="40" rx="4" stroke="currentColor" stroke-width="2"/>
+                <line x1="20" y1="38" x2="28" y2="38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="10" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Смартфоны</h3>
+            <p class="service-card__desc">Ремонт iPhone, Samsung, Xiaomi, Huawei и других брендов. Замена экранов, аккумуляторов, разъёмов.</p>
+            <ul class="service-card__list">
+              <li>Замена дисплея</li>
+              <li>Замена аккумулятора</li>
+              <li>Ремонт разъёма зарядки</li>
+              <li>Восстановление после воды</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">от 990 ₽</span>
+              <a href="#" class="service-card__link" data-modal="modal-phones">Подробнее →</a>
+            </div>
+          </div>
+          <div class="service-card__geo">
+            <svg width="120" height="120" viewBox="0 0 120 120"><polygon points="60,10 110,95 10,95" fill="none" stroke="var(--green-dim)" stroke-width="1"/></svg>
+          </div>
+        </div>
+
+        <!-- Планшеты -->
+        <div class="service-card tilt-card reveal" data-delay="100">
+          <div class="service-card__inner">
+            <div class="service-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="8" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="38" r="1.5" fill="currentColor"/>
+                <line x1="18" y1="12" x2="30" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Планшеты</h3>
+            <p class="service-card__desc">iPad, Samsung Galaxy Tab, Huawei MatePad — ремонт любой сложности с оригинальными комплектующими.</p>
+            <ul class="service-card__list">
+              <li>Замена тачскрина</li>
+              <li>Ремонт кнопок</li>
+              <li>Замена батареи</li>
+              <li>Перепрошивка</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">от 1 490 ₽</span>
+              <a href="#" class="service-card__link" data-modal="modal-tablets">Подробнее →</a>
+            </div>
+          </div>
+          <div class="service-card__geo">
+            <svg width="100" height="100" viewBox="0 0 100 100"><rect x="15" y="15" width="70" height="70" rx="2" transform="rotate(45 50 50)" fill="none" stroke="var(--green-dim)" stroke-width="1"/></svg>
+          </div>
+        </div>
+
+        <!-- Ноутбуки -->
+        <div class="service-card tilt-card reveal" data-delay="200">
+          <div class="service-card__inner">
+            <div class="service-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="8" width="36" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M2 36h44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 32h16v4H16z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Ноутбуки</h3>
+            <p class="service-card__desc">MacBook, Lenovo, ASUS, HP, Dell — диагностика, чистка, замена комплектующих и ремонт материнских плат.</p>
+            <ul class="service-card__list">
+              <li>Чистка от пыли</li>
+              <li>Замена матрицы</li>
+              <li>Ремонт клавиатуры</li>
+              <li>Апгрейд SSD/RAM</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">от 1 990 ₽</span>
+              <a href="#" class="service-card__link" data-modal="modal-laptops">Подробнее →</a>
+            </div>
+          </div>
+          <div class="service-card__geo">
+            <svg width="110" height="110" viewBox="0 0 110 110">
+              <polygon points="55,5 104,30 104,80 55,105 6,80 6,30" fill="none" stroke="var(--green-dim)" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О нас -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__layout">
+        <div class="about__visual reveal">
+          <div class="about__cube-scene">
+            <div class="about__cube">
+              <div class="about__cube-face about__cube-front">
+                <svg width="60" height="60" viewBox="0 0 60 60"><polygon points="30,5 55,50 5,50" fill="none" stroke="var(--green)" stroke-width="2"/></svg>
+              </div>
+              <div class="about__cube-face about__cube-back">
+                <svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="var(--green)" stroke-width="2"/></svg>
+              </div>
+              <div class="about__cube-face about__cube-right">
+                <svg width="60" height="60" viewBox="0 0 60 60"><rect x="8" y="8" width="44" height="44" rx="2" transform="rotate(45 30 30)" fill="none" stroke="var(--green)" stroke-width="2"/></svg>
+              </div>
+              <div class="about__cube-face about__cube-left">
+                <svg width="60" height="60" viewBox="0 0 60 60">
+                  <polygon points="30,3 57,17 57,43 30,57 3,43 3,17" fill="none" stroke="var(--green)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="about__cube-face about__cube-top">
+                <span class="about__cube-text">10+</span>
+              </div>
+              <div class="about__cube-face about__cube-bottom">
+                <span class="about__cube-text">лет</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__content">
+          <span class="section-label reveal">О компании</span>
+          <h2 class="section-title reveal" data-delay="50">Почему выбирают <span class="accent">нас</span></h2>
+          <p class="about__text reveal" data-delay="100">
+            За 10 лет работы мы отремонтировали более 12 500 устройств и заслужили доверие тысяч клиентов. 
+            Наша команда — сертифицированные мастера с опытом от 5 лет.
+          </p>
+          <div class="about__features">
+            <div class="about__feature reveal" data-delay="150">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              </div>
+              <div>
+                <h4>Гарантия 3 месяца</h4>
+                <p>На все виды работ и запчасти</p>
+              </div>
+            </div>
+            <div class="about__feature reveal" data-delay="200">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h4>Ремонт от 20 минут</h4>
+                <p>Большинство ремонтов в день обращения</p>
+              </div>
+            </div>
+            <div class="about__feature reveal" data-delay="250">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <div>
+                <h4>Оригинальные запчасти</h4>
+                <p>Работаем только с проверенными поставщиками</p>
+              </div>
+            </div>
+            <div class="about__feature reveal" data-delay="300">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0110 10c0 5.52-4.48 10-10 10S2 17.52 2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h4>Бесплатная диагностика</h4>
+                <p>Точно определим проблему без скрытых платежей</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Процесс -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Процесс</span>
+        <h2 class="section-title">Как мы <span class="accent">работаем</span></h2>
+      </div>
+      <div class="process__timeline">
+        <div class="process__line"></div>
+        <div class="process__step reveal" data-delay="0">
+          <div class="process__step-marker">
+            <span>01</span>
+          </div>
+          <div class="process__step-content">
+            <div class="process__step-geo">
+              <svg width="80" height="80" viewBox="0 0 80 80"><polygon points="40,5 75,65 5,65" fill="none" stroke="var(--green-dim)" stroke-width="1"/></svg>
+            </div>
+            <h3>Обращение</h3>
+            <p>Позвоните, напишите или приходите лично. Опишите проблему — мы подскажем предварительную стоимость.</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-delay="100">
+          <div class="process__step-marker">
+            <span>02</span>
+          </div>
+          <div class="process__step-content">
+            <div class="process__step-geo">
+              <svg width="70" height="70" viewBox="0 0 70 70"><rect x="10" y="10" width="50" height="50" rx="2" transform="rotate(45 35 35)" fill="none" stroke="var(--green-dim)" stroke-width="1"/></svg>
+            </div>
+            <h3>Диагностика</h3>
+            <p>Бесплатно проводим полную диагностику устройства и согласовываем точную стоимость и сроки.</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-delay="200">
+          <div class="process__step-marker">
+            <span>03</span>
+          </div>
+          <div class="process__step-content">
+            <div class="process__step-geo">
+              <svg width="75" height="75" viewBox="0 0 75 75"><circle cx="37.5" cy="37.5" r="30" fill="none" stroke="var(--green-dim)" stroke-width="1"/></svg>
+            </div>
+            <h3>Ремонт</h3>
+            <p>Выполняем ремонт с использованием оригинальных запчастей. Большинство ремонтов — в день обращения.</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-delay="300">
+          <div class="process__step-marker">
+            <span>04</span>
+          </div>
+          <div class="process__step-content">
+            <div class="process__step-geo">
+              <svg width="75" height="75" viewBox="0 0 75 75">
+                <polygon points="37.5,3 71,20 71,55 37.5,72 4,55 4,20" fill="none" stroke="var(--green-dim)" stroke-width="1"/>
+              </svg>
+            </div>
+            <h3>Выдача с гарантией</h3>
+            <p>Проверяем устройство при вас, выдаём гарантийный талон. Оплата любым удобным способом.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Цены -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Прозрачные цены</span>
+        <h2 class="section-title">Стоимость <span class="accent">ремонта</span></h2>
+        <p class="section-desc">Точная стоимость определяется после бесплатной диагностики</p>
+      </div>
+      <div class="pricing__grid">
+        <div class="pricing__card tilt-card reveal" data-delay="0">
+          <div class="pricing__card-header">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect x="8" y="2" width="20" height="32" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="18" cy="7" r="1" fill="currentColor"/>
+            </svg>
+            <h3>Смартфоны</h3>
+          </div>
+          <ul class="pricing__list">
+            <li><span>Замена дисплея</span><span>от 2 990 ₽</span></li>
+            <li><span>Замена аккумулятора</span><span>от 990 ₽</span></li>
+            <li><span>Замена разъёма</span><span>от 1 490 ₽</span></li>
+            <li><span>Ремонт после воды</span><span>от 1 990 ₽</span></li>
+            <li><span>Замена камеры</span><span>от 1 790 ₽</span></li>
+            <li><span>Ремонт кнопок</span><span>от 790 ₽</span></li>
+          </ul>
+        </div>
+        <div class="pricing__card pricing__card--featured tilt-card reveal" data-delay="100">
+          <div class="pricing__card-badge">Популярное</div>
+          <div class="pricing__card-header">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect x="4" y="6" width="28" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="18" cy="28" r="1" fill="currentColor"/>
+            </svg>
+            <h3>Планшеты</h3>
+          </div>
+          <ul class="pricing__list">
+            <li><span>Замена дисплея</span><span>от 3 990 ₽</span></li>
+            <li><span>Замена тачскрина</span><span>от 2 490 ₽</span></li>
+            <li><span>Замена аккумулятора</span><span>от 1 490 ₽</span></li>
+            <li><span>Перепрошивка</span><span>от 990 ₽</span></li>
+            <li><span>Ремонт разъёма</span><span>от 1 690 ₽</span></li>
+            <li><span>Замена динамика</span><span>от 1 290 ₽</span></li>
+          </ul>
+        </div>
+        <div class="pricing__card tilt-card reveal" data-delay="200">
+          <div class="pricing__card-header">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect x="4" y="6" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2 28h32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <h3>Ноутбуки</h3>
+          </div>
+          <ul class="pricing__list">
+            <li><span>Чистка + термопаста</span><span>от 1 990 ₽</span></li>
+            <li><span>Замена матрицы</span><span>от 4 990 ₽</span></li>
+            <li><span>Замена клавиатуры</span><span>от 2 990 ₽</span></li>
+            <li><span>Апгрейд SSD</span><span>от 990 ₽</span></li>
+            <li><span>Ремонт петель</span><span>от 2 490 ₽</span></li>
+            <li><span>Ремонт платы</span><span>от 3 990 ₽</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Отзывы</span>
+        <h2 class="section-title">Нам <span class="accent">доверяют</span></h2>
+      </div>
+      <div class="reviews__slider" id="reviewsSlider">
+        <div class="reviews__track" id="reviewsTrack">
+          <div class="reviews__card">
+            <div class="reviews__stars">★★★★★</div>
+            <p class="reviews__text">Заменили экран на iPhone за 40 минут. Качество отличное, цена адекватная. Теперь только сюда!</p>
+            <div class="reviews__author">
+              <div class="reviews__avatar">АК</div>
+              <div>
+                <strong>Алексей К.</strong>
+                <span>iPhone 15 Pro — замена дисплея</span>
+              </div>
+            </div>
+          </div>
+          <div class="reviews__card">
+            <div class="reviews__stars">★★★★★</div>
+            <p class="reviews__text">Ноутбук залили кофе, думала всё — конец. Ребята восстановили за 2 дня! Работает как новый. Спасибо огромное!</p>
+            <div class="reviews__author">
+              <div class="reviews__avatar">МС</div>
+              <div>
+                <strong>Мария С.</strong>
+                <span>MacBook Air — ремонт после залития</span>
+              </div>
+            </div>
+          </div>
+          <div class="reviews__card">
+            <div class="reviews__stars">★★★★★</div>
+            <p class="reviews__text">Быстрая диагностика, честные цены. Поменяли аккумулятор на Samsung — телефон снова живёт! Рекомендую.</p>
+            <div class="reviews__author">
+              <div class="reviews__avatar">ДВ</div>
+              <div>
+                <strong>Дмитрий В.</strong>
+                <span>Samsung S24 — замена аккумулятора</span>
+              </div>
+            </div>
+          </div>
+          <div class="reviews__card">
+            <div class="reviews__stars">★★★★★</div>
+            <p class="reviews__text">Планшет ребёнка уронили с высоты — разбили экран. Заменили за час, ребёнок счастлив. Цены приятно удивили.</p>
+            <div class="reviews__author">
+              <div class="reviews__avatar">ЕП</div>
+              <div>
+                <strong>Елена П.</strong>
+                <span>iPad Air — замена стекла</span>
+              </div>
+            </div>
+          </div>
+          <div class="reviews__card">
+            <div class="reviews__stars">★★★★★</div>
+            <p class="reviews__text">Обратился с проблемой зарядки Xiaomi. Оказалось — засорился разъём. Почистили бесплатно! Честный сервис, буду обращаться.</p>
+            <div class="reviews__author">
+              <div class="reviews__avatar">ИМ</div>
+              <div>
+                <strong>Игорь М.</strong>
+                <span>Xiaomi 14 — чистка разъёма</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reviews__nav">
+          <button class="reviews__btn reviews__btn--prev" id="reviewsPrev" aria-label="Назад">
+            <svg width="20" height="20" viewBox="0 0 20 20"><path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="reviews__dots" id="reviewsDots"></div>
+          <button class="reviews__btn reviews__btn--next" id="reviewsNext" aria-label="Вперёд">
+            <svg width="20" height="20" viewBox="0 0 20 20"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- До/После -->
+  <section class="before-after" id="before-after">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Результат</span>
+        <h2 class="section-title">До и <span class="accent">после</span></h2>
+        <p class="section-desc">Потяните ползунок, чтобы увидеть результат нашей работы</p>
+      </div>
+      <div class="ba-grid">
+        <!-- Slider 1 -->
+        <div class="ba-slider reveal" data-delay="0">
+          <div class="ba-slider__wrap">
+            <div class="ba-slider__before">
+              <div class="ba-placeholder ba-placeholder--before">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="12" y="4" width="24" height="40" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M14 20l20 10M34 20L14 30" stroke="currentColor" stroke-width="1" opacity="0.5"/><circle cx="24" cy="10" r="1.5" fill="currentColor"/></svg>
+                <span>До ремонта</span>
+                <small>Разбитый дисплей iPhone</small>
+              </div>
+            </div>
+            <div class="ba-slider__after">
+              <div class="ba-placeholder ba-placeholder--after">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="12" y="4" width="24" height="40" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="10" r="1.5" fill="currentColor"/><path d="M19 24l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>После ремонта</span>
+                <small>Новый оригинальный дисплей</small>
+              </div>
+            </div>
+            <input type="range" class="ba-slider__range" min="0" max="100" value="50">
+            <div class="ba-slider__line"></div>
+            <div class="ba-slider__handle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 4l-4 6 4 6M13 4l4 6-4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <p class="ba-slider__caption">Замена дисплея iPhone — 45 мин</p>
+        </div>
+        <!-- Slider 2 -->
+        <div class="ba-slider reveal" data-delay="100">
+          <div class="ba-slider__wrap">
+            <div class="ba-slider__before">
+              <div class="ba-placeholder ba-placeholder--before">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="6" y="8" width="36" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 36h44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M10 16l28 10M38 16L10 26" stroke="currentColor" stroke-width="1" opacity="0.5"/></svg>
+                <span>До ремонта</span>
+                <small>Залитый ноутбук MacBook</small>
+              </div>
+            </div>
+            <div class="ba-slider__after">
+              <div class="ba-placeholder ba-placeholder--after">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="6" y="8" width="36" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 36h44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M19 20l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>После ремонта</span>
+                <small>Полное восстановление платы</small>
+              </div>
+            </div>
+            <input type="range" class="ba-slider__range" min="0" max="100" value="50">
+            <div class="ba-slider__line"></div>
+            <div class="ba-slider__handle">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 4l-4 6 4 6M13 4l4 6-4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <p class="ba-slider__caption">Ремонт MacBook после залития — 2 дня</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Вопросы</span>
+        <h2 class="section-title">Частые <span class="accent">вопросы</span></h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item reveal" data-delay="0">
+          <button class="faq__question" aria-expanded="false">
+            <span>Сколько длится ремонт?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Большинство ремонтов выполняется в день обращения — от 20 минут до нескольких часов в зависимости от сложности. Замена дисплея или аккумулятора — обычно 30–60 минут. Сложные ремонты материнских плат могут занять 1–3 дня.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal" data-delay="50">
+          <button class="faq__question" aria-expanded="false">
+            <span>Какая гарантия на ремонт?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Мы предоставляем гарантию 3 месяца на все виды работ и установленные запчасти. Гарантийный талон выдаётся при получении устройства. Если проблема повторится — устраним бесплатно.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal" data-delay="100">
+          <button class="faq__question" aria-expanded="false">
+            <span>Можно ли подождать на месте?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Конечно! У нас комфортная зона ожидания с Wi-Fi, чаем и кофе. Вы можете наблюдать за ремонтом — мы работаем открыто, без «потайных комнат».</p>
+          </div>
+        </div>
+        <div class="faq__item reveal" data-delay="150">
+          <button class="faq__question" aria-expanded="false">
+            <span>Диагностика действительно бесплатная?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Да, диагностика полностью бесплатна и ни к чему не обязывает. Мы определим точную причину неисправности, озвучим стоимость и сроки. Если цена не устроит — вы просто забираете устройство.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal" data-delay="200">
+          <button class="faq__question" aria-expanded="false">
+            <span>Используете ли вы оригинальные запчасти?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Да, мы работаем только с оригинальными и сертифицированными комплектующими от проверенных поставщиков. По желанию клиента можем установить качественный аналог — он дешевле, но также с гарантией.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal" data-delay="250">
+          <button class="faq__question" aria-expanded="false">
+            <span>Какие способы оплаты вы принимаете?</span>
+            <div class="faq__icon"><span></span><span></span></div>
+          </button>
+          <div class="faq__answer">
+            <p>Наличные, банковская карта, перевод по номеру телефона (СБП), Apple Pay, Google Pay. Оплата производится после завершения ремонта и проверки устройства при вас.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакт -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__layout">
+        <div class="contact__info reveal">
+          <span class="section-label">Контакты</span>
+          <h2 class="section-title">Свяжитесь <span class="accent">с нами</span></h2>
+          <p class="contact__desc">Оставьте заявку и мы перезвоним в течение 15 минут. Или приходите к нам — мы всегда рады помочь!</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 2a6 6 0 016 6c0 4.5-6 10-6 10S4 12.5 4 8a6 6 0 016-6z" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              </div>
+              <div>
+                <strong>Адрес</strong>
+                <p>ул. Куликовская, д. 6, Москва</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 4h16v12H2z" stroke="currentColor" stroke-width="1.5" fill="none" rx="2"/><path d="M2 4l8 6 8-6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <p>info@azbukaremonta.ru</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20"><path d="M6.62 7.79c.93 1.82 2.42 3.28 4.24 4.21l1.41-1.41a1 1 0 011.1-.23c1.17.45 2.43.7 3.73.7a1 1 0 011 1v3.64a1 1 0 01-1 1C7.61 16.7 1 10.09 1 2.1a1 1 0 011-1h3.64a1 1 0 011 1c0 1.3.25 2.56.7 3.73a1 1 0 01-.23 1.1L6.62 7.79z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+              </div>
+              <div>
+                <strong>Телефон</strong>
+                <p>+7 (495) 665-06-37</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10 5v5l3.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <strong>Режим работы</strong>
+                <p>Ежедневно, 9:00 — 21:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-wrap reveal" data-delay="100">
+          <form class="contact__form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="form-group">
+              <label for="device">Устройство</label>
+              <select id="device" name="device">
+                <option value="">Выберите тип устройства</option>
+                <option value="phone">Смартфон</option>
+                <option value="tablet">Планшет</option>
+                <option value="laptop">Ноутбук</option>
+                <option value="other">Другое</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Опишите проблему</label>
+              <textarea id="message" name="message" rows="4" placeholder="Что случилось с устройством?"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Отправить заявку</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+          </form>
+        </div>
+      </div>
+      <!-- Карта -->
+      <div class="contact__map reveal" data-delay="200">
+        <div class="contact__map-header">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2a6 6 0 016 6c0 4.5-6 10-6 10S4 12.5 4 8a6 6 0 016-6z" stroke="var(--green)" stroke-width="1.5" fill="none"/><circle cx="10" cy="8" r="2" stroke="var(--green)" stroke-width="1.5" fill="none"/></svg>
+          <span>Москва, ул. Куликовская, д. 6</span>
+        </div>
+        <div class="contact__map-frame">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=37.605823%2C55.611524&z=16&pt=37.605823%2C55.611524%2Cpm2gnm&lang=ru_RU"
+            width="100%"
+            height="300"
+            style="border:0; border-radius: 12px;"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-icon">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                <text x="14" y="19" text-anchor="middle" fill="currentColor" font-size="14" font-weight="700" font-family="Unbounded">А</text>
+              </svg>
+            </span>
+            <span class="nav__logo-text">Азбука<span class="accent">Ремонта</span></span>
+          </a>
+          <p class="footer__tagline">Профессиональный ремонт мобильной техники с 2015 года</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4>Навигация</h4>
+            <a href="#services">Услуги</a>
+            <a href="#about">О нас</a>
+            <a href="#process">Как работаем</a>
+            <a href="#pricing">Цены</a>
+          </div>
+          <div class="footer__col">
+            <h4>Услуги</h4>
+            <a href="#services">Ремонт смартфонов</a>
+            <a href="#services">Ремонт планшетов</a>
+            <a href="#services">Ремонт ноутбуков</a>
+            <a href="#contact">Диагностика</a>
+          </div>
+          <div class="footer__col">
+            <h4>Контакты</h4>
+            <a href="tel:+74956650637">+7 (495) 665-06-37</a>
+            <a href="tel:+79153952255">+7 (915) 395-22-55</a>
+            <a href="#contact">ул. Куликовская, д. 6</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2015—2026 Азбука Ремонта. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky мессенджер кнопка -->
+  <div class="sticky-cta" id="stickyCta">
+    <button class="sticky-cta__toggle" id="stickyToggle" aria-label="Написать в мессенджер">
+      <svg class="sticky-cta__icon-chat" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="sticky-cta__icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="sticky-cta__menu" id="stickyMenu">
+      <a href="https://wa.me/79999131584" target="_blank" class="sticky-cta__link sticky-cta__link--wa">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 0C4.48 0 0 4.48 0 10c0 1.76.46 3.42 1.26 4.86L0 20l5.27-1.24A9.93 9.93 0 0010 20c5.52 0 10-4.48 10-10S15.52 0 10 0zm5.2 14.12c-.22.62-1.28 1.18-1.76 1.24-.48.06-.92.22-3.08-.64-2.6-1.04-4.24-3.72-4.36-3.88-.14-.16-1.08-1.44-1.08-2.74 0-1.3.68-1.94.92-2.2.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.58.44.22.52.72 1.78.78 1.9.06.14.1.28.02.44-.08.16-.12.26-.24.4-.12.14-.24.3-.36.42-.12.12-.24.26-.1.5.14.24.6 1 1.3 1.62.9.8 1.64 1.04 1.88 1.16.24.12.38.1.52-.06.14-.16.58-.68.74-.92.16-.24.32-.2.54-.12.22.08 1.38.66 1.62.78.24.12.4.18.46.28.06.1.06.56-.16 1.18z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="https://t.me/papajonsez" target="_blank" class="sticky-cta__link sticky-cta__link--tg">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm4.64 6.8l-1.68 7.88c-.12.56-.44.7-.9.44l-2.48-1.84-1.2 1.16c-.14.14-.24.24-.5.24l.18-2.52 4.62-4.18c.2-.18-.04-.28-.3-.1l-5.72 3.6-2.46-.76c-.54-.16-.54-.54.12-.8l9.6-3.7c.44-.16.82.1.68.78z"/></svg>
+        <span>Telegram</span>
+      </a>
+      <a href="tel:+74956650637" class="sticky-cta__link sticky-cta__link--phone">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M6.62 7.79c.93 1.82 2.42 3.28 4.24 4.21l1.41-1.41a1 1 0 011.1-.23c1.17.45 2.43.7 3.73.7a1 1 0 011 1v3.64a1 1 0 01-1 1C7.61 16.7 1 10.09 1 2.1a1 1 0 011-1h3.64a1 1 0 011 1c0 1.3.25 2.56.7 3.73a1 1 0 01-.23 1.1L6.62 7.79z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        <span>Позвонить</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Фиксированная нижняя панель (мобильная) -->
+  <div class="bottom-bar" id="bottomBar">
+    <a href="tel:+74956650637" class="bottom-bar__btn bottom-bar__btn--call">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M6.62 7.79c.93 1.82 2.42 3.28 4.24 4.21l1.41-1.41a1 1 0 011.1-.23c1.17.45 2.43.7 3.73.7a1 1 0 011 1v3.64a1 1 0 01-1 1C7.61 16.7 1 10.09 1 2.1a1 1 0 011-1h3.64a1 1 0 011 1c0 1.3.25 2.56.7 3.73a1 1 0 01-.23 1.1L6.62 7.79z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      </svg>
+      <span>Позвонить</span>
+    </a>
+    <a href="#contact" class="bottom-bar__btn bottom-bar__btn--form">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Заявка</span>
+    </a>
+  </div>
+
+  <!-- Модалки с ценами -->
+  <div class="modal-overlay" id="modalOverlay">
+    <!-- Смартфоны -->
+    <div class="modal" id="modal-phones" role="dialog" aria-modal="true">
+      <div class="modal__header">
+        <div class="modal__title-row">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="7" y="2" width="14" height="24" rx="3" stroke="var(--green)" stroke-width="1.5"/><circle cx="14" cy="6" r="1" fill="var(--green)"/></svg>
+          <h3>Ремонт смартфонов</h3>
+        </div>
+        <button class="modal__close" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__section">
+          <h4>iPhone</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Замена дисплея (iPhone 7/8)</span><span>от 2 490 ₽</span></div>
+            <div class="modal__price-row"><span>Замена дисплея (iPhone X/XS)</span><span>от 4 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена дисплея (iPhone 11–15)</span><span>от 5 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена аккумулятора</span><span>от 1 200 ₽</span></div>
+            <div class="modal__price-row"><span>Замена разъёма зарядки</span><span>от 1 490 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт после воды</span><span>от 1 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена камеры</span><span>от 1 790 ₽</span></div>
+            <div class="modal__price-row"><span>Замена динамика</span><span>от 990 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__section">
+          <h4>Samsung / Xiaomi / Huawei и др.</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Замена дисплея</span><span>от 2 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена аккумулятора</span><span>от 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена разъёма зарядки</span><span>от 1 290 ₽</span></div>
+            <div class="modal__price-row"><span>Прошивка устройства</span><span>от 690 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт после воды</span><span>от 1 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена кнопок</span><span>от 790 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__note">* Точная стоимость определяется после бесплатной диагностики</div>
+      </div>
+      <div class="modal__footer">
+        <a href="#contact" class="btn btn--primary modal__cta">Оставить заявку</a>
+      </div>
+    </div>
+
+    <!-- Планшеты -->
+    <div class="modal" id="modal-tablets" role="dialog" aria-modal="true">
+      <div class="modal__header">
+        <div class="modal__title-row">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="4" width="22" height="20" rx="3" stroke="var(--green)" stroke-width="1.5"/><circle cx="14" cy="22" r="1" fill="var(--green)"/></svg>
+          <h3>Ремонт планшетов</h3>
+        </div>
+        <button class="modal__close" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__section">
+          <h4>iPad</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Замена дисплея (iPad 2/3/4)</span><span>от 2 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена дисплея (iPad Air/Pro)</span><span>от 4 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена дисплея (iPad mini)</span><span>от 3 490 ₽</span></div>
+            <div class="modal__price-row"><span>Замена тачскрина</span><span>от 2 490 ₽</span></div>
+            <div class="modal__price-row"><span>Замена аккумулятора</span><span>от 1 490 ₽</span></div>
+            <div class="modal__price-row"><span>Замена разъёма</span><span>от 1 690 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__section">
+          <h4>Samsung / Huawei / Другие</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Замена дисплея</span><span>от 3 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена тачскрина</span><span>от 1 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена аккумулятора</span><span>от 1 000 ₽</span></div>
+            <div class="modal__price-row"><span>Перепрошивка</span><span>от 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена динамика</span><span>от 1 290 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт кнопок</span><span>от 890 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__note">* Точная стоимость определяется после бесплатной диагностики</div>
+      </div>
+      <div class="modal__footer">
+        <a href="#contact" class="btn btn--primary modal__cta">Оставить заявку</a>
+      </div>
+    </div>
+
+    <!-- Ноутбуки -->
+    <div class="modal" id="modal-laptops" role="dialog" aria-modal="true">
+      <div class="modal__header">
+        <div class="modal__title-row">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="5" width="22" height="14" rx="2" stroke="var(--green)" stroke-width="1.5"/><path d="M1 21h26" stroke="var(--green)" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Ремонт ноутбуков</h3>
+        </div>
+        <button class="modal__close" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__section">
+          <h4>MacBook</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Чистка + замена термопасты</span><span>от 2 490 ₽</span></div>
+            <div class="modal__price-row"><span>Замена матрицы</span><span>от 6 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена клавиатуры</span><span>от 4 990 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт материнской платы</span><span>от 4 990 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт после залития</span><span>от 3 990 ₽</span></div>
+            <div class="modal__price-row"><span>Апгрейд SSD</span><span>от 1 490 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__section">
+          <h4>Lenovo / ASUS / HP / Dell и др.</h4>
+          <div class="modal__price-list">
+            <div class="modal__price-row"><span>Чистка + замена термопасты</span><span>от 1 500 ₽</span></div>
+            <div class="modal__price-row"><span>Замена матрицы</span><span>от 4 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена клавиатуры</span><span>от 2 990 ₽</span></div>
+            <div class="modal__price-row"><span>Ремонт петель</span><span>от 2 490 ₽</span></div>
+            <div class="modal__price-row"><span>Апгрейд SSD/RAM</span><span>от 990 ₽</span></div>
+            <div class="modal__price-row"><span>Замена разъёма питания</span><span>от 1 490 ₽</span></div>
+          </div>
+        </div>
+        <div class="modal__note">* Точная стоимость определяется после бесплатной диагностики</div>
+      </div>
+      <div class="modal__footer">
+        <a href="#contact" class="btn btn--primary modal__cta">Оставить заявку</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
